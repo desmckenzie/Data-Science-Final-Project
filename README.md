@@ -1,7 +1,6 @@
-# Data Science Final Project
-Destiny McKenzie
-
 # Hospital Billing Disparities
+## By Destiny McKenzie
+### This contains an overview of the final project for DS 201. For more detail, check out the tutorial video or run the notebook in Posit Cloud. The links will be provided at the end.
 
 ## Introduction
 
