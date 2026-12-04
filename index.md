@@ -1114,12 +1114,14 @@ to predict individual charges, only to identify groups and regions where
 billing patterns warrant closer review.
 
 ## More Information
-### Videos
 **Presentation Video**
 [![Watch Presentation](https://img.shields.io/badge/Watch%20Tutorial-YouTube-red?logo=youtube)](https://youtu.be/66-oZ15-4xc)
 
 **Tutorial Video**
 [![Watch Tutorial](https://img.shields.io/badge/Watch%20Tutorial-YouTube-red?logo=youtube)](https://youtu.be/e-4tTZhtnrM)
 
-### Posit Cloud Notebook
+**Posit Cloud Notebook**
 [![Open in Posit Cloud](https://img.shields.io/badge/Open%20in-Posit%20Cloud-75AADB?logo=rstudio&logoColor=white)](https://posit.cloud/content/13490572)
+
+**GitHub IO Page**
+[GitHub Repository](https://github.com/desmckenzie/Data-Science-Final-Project.git)
