@@ -3,7 +3,7 @@ project:
 
 website:
   title: "Hospital Charge Disparities"
-  repo-url: https://github.com/YOUR_USERNAME/Hospital-Charge-Disparities
+  repo-url: https://github.com/desmckenzie/Data-Science-Final-Project.git
   repo-actions: [source]
 
 format:
