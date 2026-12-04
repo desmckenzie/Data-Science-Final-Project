@@ -14,9 +14,5 @@ website:
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
-    toc: true
-    code-fold: true
-    smooth-scroll: true
+    theme: cosmo
+    css: styles.css
