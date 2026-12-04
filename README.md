@@ -1118,7 +1118,7 @@ billing patterns warrant closer review.
 **Presentation Video**
 [![Watch Presentation](https://img.shields.io/badge/Watch%20Tutorial-YouTube-red?logo=youtube)](https://youtu.be/66-oZ15-4xc)
 
-**Tutorial Video
+**Tutorial Video**
 [![Watch Tutorial](https://img.shields.io/badge/Watch%20Tutorial-YouTube-red?logo=youtube)](https://youtu.be/e-4tTZhtnrM)
 
 ### Posit Cloud Notebook
